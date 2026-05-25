@@ -1,6 +1,7 @@
--- Problem: Weather Observation Station 1
--- URL: https://www.hackerrank.com/challenges/weather-observation-station-1/problem
+-- Problem: Employee Names
+-- URL: https://www.hackerrank.com/challenges/name-of-employees/problem
 -- Difficulty: Easy
 
-select CITY, STATE
-from STATION;
+select NAME
+from EMPLOYEE
+order by NAME ASC;
